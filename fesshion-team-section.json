@@ -1,0 +1,503 @@
+{
+    "version": "0.4",
+    "title": "Fesshion \u2013 Team Section",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-team",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "6979061c",
+            "settings": {
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "60",
+                    "right": "10",
+                    "bottom": "60",
+                    "left": "10",
+                    "isLinked": ""
+                }
+            },
+            "elements": [
+                {
+                    "id": "7cfa52b9",
+                    "settings": {
+                        "_column_size": "100"
+                    },
+                    "elements": [
+                        {
+                            "id": "1ac03b17",
+                            "settings": {
+                                "structure": "30",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "10",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "margin_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "788dc7d6",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3f94ca2b",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-out-diag-1",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-2021-08-30-02-21-37-utc-1.jpg",
+                                                    "id": "241",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Gisbert Gu\u00e9rin",
+                                                "eihe_description": "PROJECT MANAGER\n\n",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=222e1d7",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=c326bba"
+                                                },
+                                                "eihe_vertical_align": "flex-end",
+                                                "eihe_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": "1"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "5c535d2",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "53727222",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-out-diag-1",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designers-at-work-2022-02-08-05-58-46-utc-1.jpg",
+                                                    "id": "239",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Gisbert Gu\u00e9rin",
+                                                "eihe_description": "PROJECT MANAGER\n\n",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=222e1d7",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=c326bba"
+                                                },
+                                                "eihe_vertical_align": "flex-end",
+                                                "eihe_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": "1"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "2ed3dc0b",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "66d13684",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-out-diag-1",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/female-fashion-designer-with-her-works-2022-04-19-22-50-55-utc-1.jpg",
+                                                    "id": "237",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Gisbert Gu\u00e9rin",
+                                                "eihe_description": "PROJECT MANAGER\n\n",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=222e1d7",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=c326bba"
+                                                },
+                                                "eihe_vertical_align": "flex-end",
+                                                "eihe_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": "1"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "section"
+                        },
+                        {
+                            "id": "50ccdb9",
+                            "settings": {
+                                "structure": "30",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "margin_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "1b5ce9de",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "4447075f",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-out-diag-1",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-in-studio-2021-08-26-16-14-12-utc.jpg",
+                                                    "id": "240",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Gisbert Gu\u00e9rin",
+                                                "eihe_description": "PROJECT MANAGER\n\n",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=222e1d7",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=c326bba"
+                                                },
+                                                "eihe_vertical_align": "flex-end",
+                                                "eihe_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": "1"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "5a45af9",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "20c604b4",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-out-diag-1",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/dressmaker-fashion-designer-and-tailor-concept-2021-10-19-01-16-04-utc-2.jpg",
+                                                    "id": "238",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Gisbert Gu\u00e9rin",
+                                                "eihe_description": "PROJECT MANAGER\n\n",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=222e1d7",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=c326bba"
+                                                },
+                                                "eihe_vertical_align": "flex-end",
+                                                "eihe_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": "1"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "c087bac",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "1dfa04f1",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-out-diag-1",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-2021-08-26-16-31-09-utc-1-1.jpg",
+                                                    "id": "236",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Gisbert Gu\u00e9rin",
+                                                "eihe_description": "PROJECT MANAGER\n\n",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=222e1d7",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=c326bba"
+                                                },
+                                                "eihe_vertical_align": "flex-end",
+                                                "eihe_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": "1"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": "",
+                    "elType": "column"
+                }
+            ],
+            "isInner": "",
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_canvas"
+    }
+}

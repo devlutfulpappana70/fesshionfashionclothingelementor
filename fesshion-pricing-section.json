@@ -1,0 +1,835 @@
+{
+    "version": "0.4",
+    "title": "Fesshion \u2013 Pricing Section",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-pricing",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "3d4c98c7",
+            "settings": {
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "60",
+                    "right": "0",
+                    "bottom": "60",
+                    "left": "0",
+                    "isLinked": ""
+                }
+            },
+            "elements": [
+                {
+                    "id": "145e4714",
+                    "settings": {
+                        "_column_size": "100"
+                    },
+                    "elements": [
+                        {
+                            "id": "11252904",
+                            "settings": {
+                                "ekit_heading_title": "Choose The Plan That Suits You",
+                                "ekit_heading_sub_title_show": "yes",
+                                "ekit_heading_sub_title": "Our Pricing plan",
+                                "ekit_heading_sub_title_position": "before_title",
+                                "shadow_text_content": "bussiness",
+                                "ekit_heading_title_margin": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "0",
+                                    "bottom": "30",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "ekit_heading_focused_title_secondary_spacing": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "ekit_heading_sub_title_margn": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "5",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "_animation": "fadeInUp",
+                                "__globals__": {
+                                    "ekit_heading_title_color": "globals\/colors?id=secondary",
+                                    "ekit_heading_title_typography_typography": "globals\/typography?id=secondary",
+                                    "ekit_heading_focused_title_color": "globals\/colors?id=primary",
+                                    "ekit_heading_focused_title_typography_typography": "globals\/typography?id=secondary",
+                                    "ekit_heading_sub_title_color": "globals\/colors?id=primary",
+                                    "ekit_heading_sub_title_typography_typography": "globals\/typography?id=383d5da",
+                                    "ekit_heading_seperator_color": "globals\/colors?id=primary",
+                                    "ekit_heading_title_color_tablet": "globals\/colors?id=secondary"
+                                },
+                                "ekit_heading_title_align": "text_center",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "30",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "ekit_heading_seperator_image": {
+                                    "url": "https:\/\/tkpro-demo2.envalab.com\/01\/wp-content\/plugins\/elementor\/assets\/images\/placeholder.png",
+                                    "id": "-1"
+                                },
+                                "ekit_heading_seperator_style": "elementskit-border-divider elementskit-style-long",
+                                "ekit_heading_seperator_width": {
+                                    "unit": "px",
+                                    "size": "40",
+                                    "sizes": []
+                                },
+                                "ekit_heading_seperator_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "ekit_heading_seperator_height": {
+                                    "unit": "px",
+                                    "size": "2",
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1bc7706c",
+                            "settings": {
+                                "structure": "30",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "",
+                                    "right": "0",
+                                    "bottom": "",
+                                    "left": "0",
+                                    "isLinked": "1"
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "5923fc29",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "7d079f55",
+                                            "settings": {
+                                                "heading": "Basic Plan",
+                                                "sub_heading": "Basic Plan Service",
+                                                "heading_tag": "h4",
+                                                "price": "49.00",
+                                                "period": "Monthly",
+                                                "features_list": [
+                                                    {
+                                                        "item_text": "Pattern Making",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "962266a",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item_text": "Fashion Consulting",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "1b398ad",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item_text": "Fashion Illustration",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        },
+                                                        "_id": "753d3fc"
+                                                    },
+                                                    {
+                                                        "item_text": "100% Guarantee",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "b5f6107",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    }
+                                                ],
+                                                "button_text": "Select Plan",
+                                                "footer_additional_info": "",
+                                                "show_ribbon": "",
+                                                "ribbon_title": "Popular",
+                                                "header_padding": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "30",
+                                                    "bottom": "30",
+                                                    "left": "30",
+                                                    "isLinked": "1"
+                                                },
+                                                "header_padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "pricing_element_padding": {
+                                                    "unit": "px",
+                                                    "top": "40",
+                                                    "right": "0",
+                                                    "bottom": "40",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "currency_size": {
+                                                    "unit": "px",
+                                                    "size": "40",
+                                                    "sizes": []
+                                                },
+                                                "features_list_alignment": "center",
+                                                "footer_padding": {
+                                                    "unit": "px",
+                                                    "top": "60",
+                                                    "right": "0",
+                                                    "bottom": "60",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "button_hover_animation": "grow",
+                                                "_box_shadow_box_shadow": {
+                                                    "horizontal": "0",
+                                                    "vertical": "12",
+                                                    "blur": "15",
+                                                    "spread": "-15",
+                                                    "color": "rgba(0, 0, 0, 0.5)"
+                                                },
+                                                "__globals__": {
+                                                    "header_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "heading_typography_typography": "globals\/typography?id=secondary",
+                                                    "heading_color": "globals\/colors?id=primary",
+                                                    "pricing_element_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "price_typography_typography": "globals\/typography?id=secondary",
+                                                    "price_color": "globals\/colors?id=secondary",
+                                                    "period_typography_typography": "globals\/typography?id=text",
+                                                    "period_color": "globals\/colors?id=secondary",
+                                                    "features_list_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "features_list_typography_typography": "globals\/typography?id=text",
+                                                    "features_list_color": "globals\/colors?id=text",
+                                                    "footer_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "_border_hover_color": "",
+                                                    "_border_color": "",
+                                                    "button_background_color": "globals\/colors?id=primary",
+                                                    "sub_heading_typography_typography": "globals\/typography?id=c326bba",
+                                                    "button_text_color": "globals\/colors?id=secondary",
+                                                    "divider_color": "globals\/colors?id=6e7a1b8",
+                                                    "heading_typography_font_family": "Open Sans",
+                                                    "sub_heading_color": "globals\/colors?id=secondary",
+                                                    "_background_color": "globals\/colors?id=2d6ec49",
+                                                    "button_hover_border_color": "globals\/colors?id=primary",
+                                                    "button_background_hover_color": "globals\/colors?id=secondary",
+                                                    "button_hover_color": "globals\/colors?id=0679442",
+                                                    "button_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "header_bg_color": "#6D6BD9",
+                                                "price_color": "#202044",
+                                                "price_typography_typography": "custom",
+                                                "price_typography_font_family": "Inter",
+                                                "price_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": "46",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": "36",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": "28",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_weight": "800",
+                                                "price_typography_text_transform": "capitalize",
+                                                "period_color": "#6D6BD9",
+                                                "features_list_color": "#737C91",
+                                                "features_list_typography_typography": "custom",
+                                                "features_list_typography_font_family": "Inter",
+                                                "features_list_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": "16",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": "15",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": "14",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_weight": "500",
+                                                "_background_background": "classic",
+                                                "_border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": "1"
+                                                },
+                                                "_box_shadow_box_shadow_type": "yes",
+                                                "_border_hover_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": "1"
+                                                },
+                                                "_box_shadow_hover_box_shadow_type": "yes",
+                                                "_box_shadow_hover_box_shadow": {
+                                                    "horizontal": "0",
+                                                    "vertical": "24",
+                                                    "blur": "30",
+                                                    "spread": "-30",
+                                                    "color": "rgba(0,0,0,0.5)"
+                                                },
+                                                "currency_format": ",",
+                                                "fractional_part_vertical_position": "",
+                                                "divider_weight": {
+                                                    "unit": "px",
+                                                    "size": "1",
+                                                    "sizes": []
+                                                },
+                                                "period_position": "beside",
+                                                "button_background_color": "#6D6BD9"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "price-table",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "17b0dda1",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3d80a2af",
+                                            "settings": {
+                                                "heading": "Enterprise Plan",
+                                                "sub_heading": "Enterprise Plan Service",
+                                                "heading_tag": "h4",
+                                                "price": "59.00",
+                                                "period": "Monthly",
+                                                "features_list": [
+                                                    {
+                                                        "item_text": "Pattern Making",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "962266a",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item_text": "Fashion Consulting",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "1b398ad",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item_text": "Fashion Illustration",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        },
+                                                        "_id": "753d3fc"
+                                                    },
+                                                    {
+                                                        "item_text": "100% Guarantee",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "b5f6107",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    }
+                                                ],
+                                                "button_text": "Select Plan",
+                                                "footer_additional_info": "",
+                                                "ribbon_title": "Popular",
+                                                "header_padding": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "30",
+                                                    "bottom": "30",
+                                                    "left": "30",
+                                                    "isLinked": "1"
+                                                },
+                                                "header_padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "pricing_element_padding": {
+                                                    "unit": "px",
+                                                    "top": "40",
+                                                    "right": "0",
+                                                    "bottom": "40",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "currency_size": {
+                                                    "unit": "px",
+                                                    "size": "40",
+                                                    "sizes": []
+                                                },
+                                                "features_list_alignment": "center",
+                                                "footer_padding": {
+                                                    "unit": "px",
+                                                    "top": "60",
+                                                    "right": "0",
+                                                    "bottom": "60",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "button_hover_animation": "grow",
+                                                "_box_shadow_box_shadow": {
+                                                    "horizontal": "0",
+                                                    "vertical": "12",
+                                                    "blur": "15",
+                                                    "spread": "-15",
+                                                    "color": "rgba(0, 0, 0, 0.5)"
+                                                },
+                                                "__globals__": {
+                                                    "header_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "heading_typography_typography": "globals\/typography?id=secondary",
+                                                    "heading_color": "globals\/colors?id=primary",
+                                                    "pricing_element_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "price_typography_typography": "globals\/typography?id=secondary",
+                                                    "price_color": "globals\/colors?id=secondary",
+                                                    "period_typography_typography": "globals\/typography?id=text",
+                                                    "period_color": "globals\/colors?id=secondary",
+                                                    "features_list_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "features_list_typography_typography": "globals\/typography?id=text",
+                                                    "features_list_color": "globals\/colors?id=text",
+                                                    "footer_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "_border_hover_color": "",
+                                                    "_border_color": "",
+                                                    "button_background_color": "globals\/colors?id=primary",
+                                                    "sub_heading_typography_typography": "globals\/typography?id=c326bba",
+                                                    "button_text_color": "globals\/colors?id=secondary",
+                                                    "divider_color": "globals\/colors?id=6e7a1b8",
+                                                    "heading_typography_font_family": "Open Sans",
+                                                    "sub_heading_color": "globals\/colors?id=secondary",
+                                                    "_background_color": "globals\/colors?id=2d6ec49",
+                                                    "ribbon_bg_color": "globals\/colors?id=secondary",
+                                                    "ribbon_text_color": "globals\/colors?id=0679442",
+                                                    "ribbon_typography_typography": "globals\/typography?id=c326bba",
+                                                    "button_hover_border_color": "globals\/colors?id=primary",
+                                                    "button_background_hover_color": "globals\/colors?id=secondary",
+                                                    "button_hover_color": "globals\/colors?id=0679442",
+                                                    "button_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "header_bg_color": "#6D6BD9",
+                                                "price_color": "#202044",
+                                                "price_typography_typography": "custom",
+                                                "price_typography_font_family": "Inter",
+                                                "price_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": "46",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": "36",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": "28",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_weight": "800",
+                                                "price_typography_text_transform": "capitalize",
+                                                "period_color": "#6D6BD9",
+                                                "features_list_color": "#737C91",
+                                                "features_list_typography_typography": "custom",
+                                                "features_list_typography_font_family": "Inter",
+                                                "features_list_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": "16",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": "15",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": "14",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_weight": "500",
+                                                "_background_background": "classic",
+                                                "_border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": "1"
+                                                },
+                                                "_box_shadow_box_shadow_type": "yes",
+                                                "_border_hover_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": "1"
+                                                },
+                                                "_box_shadow_hover_box_shadow_type": "yes",
+                                                "_box_shadow_hover_box_shadow": {
+                                                    "horizontal": "0",
+                                                    "vertical": "24",
+                                                    "blur": "30",
+                                                    "spread": "-30",
+                                                    "color": "rgba(0,0,0,0.5)"
+                                                },
+                                                "currency_format": ",",
+                                                "fractional_part_vertical_position": "",
+                                                "divider_weight": {
+                                                    "unit": "px",
+                                                    "size": "1",
+                                                    "sizes": []
+                                                },
+                                                "period_position": "beside",
+                                                "button_background_color": "#6D6BD9",
+                                                "ribbon_horizontal_position": "right"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "price-table",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "44db3048",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "34a19f50",
+                                            "settings": {
+                                                "heading": "Premium Plan",
+                                                "sub_heading": "Premium Plan Service",
+                                                "heading_tag": "h4",
+                                                "price": "69.00",
+                                                "period": "Monthly",
+                                                "features_list": [
+                                                    {
+                                                        "item_text": "Pattern Making",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "962266a",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item_text": "Fashion Consulting",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "1b398ad",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item_text": "Fashion Illustration",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        },
+                                                        "_id": "753d3fc"
+                                                    },
+                                                    {
+                                                        "item_text": "100% Guarantee",
+                                                        "selected_item_icon": {
+                                                            "value": "far fa-dot-circle",
+                                                            "library": "fa-regular"
+                                                        },
+                                                        "_id": "b5f6107",
+                                                        "__globals__": {
+                                                            "item_icon_color": "globals\/colors?id=primary"
+                                                        }
+                                                    }
+                                                ],
+                                                "button_text": "Select Plan",
+                                                "footer_additional_info": "",
+                                                "show_ribbon": "",
+                                                "ribbon_title": "Popular",
+                                                "header_padding": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "30",
+                                                    "bottom": "30",
+                                                    "left": "30",
+                                                    "isLinked": "1"
+                                                },
+                                                "header_padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "pricing_element_padding": {
+                                                    "unit": "px",
+                                                    "top": "40",
+                                                    "right": "0",
+                                                    "bottom": "40",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "currency_size": {
+                                                    "unit": "px",
+                                                    "size": "40",
+                                                    "sizes": []
+                                                },
+                                                "features_list_alignment": "center",
+                                                "footer_padding": {
+                                                    "unit": "px",
+                                                    "top": "60",
+                                                    "right": "0",
+                                                    "bottom": "60",
+                                                    "left": "0",
+                                                    "isLinked": ""
+                                                },
+                                                "button_hover_animation": "grow",
+                                                "_box_shadow_box_shadow": {
+                                                    "horizontal": "0",
+                                                    "vertical": "12",
+                                                    "blur": "15",
+                                                    "spread": "-15",
+                                                    "color": "rgba(0, 0, 0, 0.5)"
+                                                },
+                                                "__globals__": {
+                                                    "header_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "heading_typography_typography": "globals\/typography?id=secondary",
+                                                    "heading_color": "globals\/colors?id=primary",
+                                                    "pricing_element_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "price_typography_typography": "globals\/typography?id=secondary",
+                                                    "price_color": "globals\/colors?id=secondary",
+                                                    "period_typography_typography": "globals\/typography?id=text",
+                                                    "period_color": "globals\/colors?id=secondary",
+                                                    "features_list_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "features_list_typography_typography": "globals\/typography?id=text",
+                                                    "features_list_color": "globals\/colors?id=text",
+                                                    "footer_bg_color": "globals\/colors?id=6e7a1b8",
+                                                    "_border_hover_color": "",
+                                                    "_border_color": "",
+                                                    "button_background_color": "globals\/colors?id=primary",
+                                                    "sub_heading_typography_typography": "globals\/typography?id=c326bba",
+                                                    "button_text_color": "globals\/colors?id=secondary",
+                                                    "divider_color": "globals\/colors?id=6e7a1b8",
+                                                    "heading_typography_font_family": "Open Sans",
+                                                    "sub_heading_color": "globals\/colors?id=secondary",
+                                                    "_background_color": "globals\/colors?id=2d6ec49",
+                                                    "button_hover_border_color": "globals\/colors?id=primary",
+                                                    "button_background_hover_color": "globals\/colors?id=secondary",
+                                                    "button_hover_color": "globals\/colors?id=0679442",
+                                                    "button_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "header_bg_color": "#6D6BD9",
+                                                "price_color": "#202044",
+                                                "price_typography_typography": "custom",
+                                                "price_typography_font_family": "Inter",
+                                                "price_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": "46",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": "36",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": "28",
+                                                    "sizes": []
+                                                },
+                                                "price_typography_font_weight": "800",
+                                                "price_typography_text_transform": "capitalize",
+                                                "period_color": "#6D6BD9",
+                                                "features_list_color": "#737C91",
+                                                "features_list_typography_typography": "custom",
+                                                "features_list_typography_font_family": "Inter",
+                                                "features_list_typography_font_size": {
+                                                    "unit": "px",
+                                                    "size": "16",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": "15",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_size_mobile": {
+                                                    "unit": "px",
+                                                    "size": "14",
+                                                    "sizes": []
+                                                },
+                                                "features_list_typography_font_weight": "500",
+                                                "_background_background": "classic",
+                                                "_border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": "1"
+                                                },
+                                                "_box_shadow_box_shadow_type": "yes",
+                                                "_border_hover_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": "1"
+                                                },
+                                                "_box_shadow_hover_box_shadow_type": "yes",
+                                                "_box_shadow_hover_box_shadow": {
+                                                    "horizontal": "0",
+                                                    "vertical": "24",
+                                                    "blur": "30",
+                                                    "spread": "-30",
+                                                    "color": "rgba(0,0,0,0.5)"
+                                                },
+                                                "currency_format": ",",
+                                                "fractional_part_vertical_position": "",
+                                                "divider_weight": {
+                                                    "unit": "px",
+                                                    "size": "1",
+                                                    "sizes": []
+                                                },
+                                                "period_position": "beside",
+                                                "button_background_color": "#6D6BD9"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "price-table",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": "",
+                    "elType": "column"
+                }
+            ],
+            "isInner": "",
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_canvas"
+    }
+}

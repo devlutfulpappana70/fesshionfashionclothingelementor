@@ -1,0 +1,622 @@
+{
+    "version": "0.4",
+    "title": "Fesshion \u2013 Projects Section",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-portfolio",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "19578b14",
+            "settings": {
+                "background_background": "classic",
+                "background_image": {
+                    "url": "",
+                    "id": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "bottom left",
+                "background_repeat": "no-repeat",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "",
+                    "id": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "top right",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": "1",
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "__globals__": {
+                    "background_overlay_color": "",
+                    "background_color": ""
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "60",
+                    "right": "10",
+                    "bottom": "60",
+                    "left": "10",
+                    "isLinked": ""
+                }
+            },
+            "elements": [
+                {
+                    "id": "4093e674",
+                    "settings": {
+                        "_column_size": "100"
+                    },
+                    "elements": [
+                        {
+                            "id": "2bf0eb66",
+                            "settings": {
+                                "structure": "30"
+                            },
+                            "elements": [
+                                {
+                                    "id": "4cba0d9e",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "7e916121",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-2021-08-26-16-31-09-utc.jpg",
+                                                    "id": "139",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "cf89a2d",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "e30a0f3",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-working-in-studio-2022-04-19-22-49-50-utc.jpg",
+                                                    "id": "138",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "6a00e66b",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "51fc4557",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-working-2021-08-28-16-47-00-utc.jpg",
+                                                    "id": "137",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "section"
+                        },
+                        {
+                            "id": "515586",
+                            "settings": {
+                                "structure": "30"
+                            },
+                            "elements": [
+                                {
+                                    "id": "6703bd63",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "7fd312ef",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/young-woman-fashion-designer-working-2021-09-01-01-00-04-utc.jpg",
+                                                    "id": "136",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "618805fb",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3227debf",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/young-fashion-designer-2022-04-11-23-06-30-utc.jpg",
+                                                    "id": "134",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "9665fa1",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "1e225edc",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/young-fashion-designer-working-in-her-atelier-2022-04-19-23-06-40-utc.jpg",
+                                                    "id": "133",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "section"
+                        },
+                        {
+                            "id": "481beb62",
+                            "settings": {
+                                "structure": "30"
+                            },
+                            "elements": [
+                                {
+                                    "id": "4e5eb4c5",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3c4b5e35",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designers-at-work-2022-02-08-05-58-46-utc.jpg",
+                                                    "id": "132",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "400aa6d5",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "10b0ff8e",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/young-woman-fashion-designer-working-2021-09-01-01-00-04-utc.jpg",
+                                                    "id": "136",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "68c32c44",
+                                    "settings": {
+                                        "_column_size": "33"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5e41c65b",
+                                            "settings": {
+                                                "eihe_effect": "eihe-shutter-in-out-diag-2",
+                                                "eihe_image": {
+                                                    "url": "https:\/\/tkpro-demo2.envalab.com\/25\/wp-content\/uploads\/sites\/26\/2022\/04\/fashion-designer-2022-03-07-17-37-50-utc-1.jpg",
+                                                    "id": "135",
+                                                    "alt": "",
+                                                    "source": "library"
+                                                },
+                                                "eihe_title": "Fashion Illustration",
+                                                "eihe_description": "Fashion Design",
+                                                "eihe_image_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": "1"
+                                                },
+                                                "icon_color": "",
+                                                "icon_size": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "icon_space": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "_animation": "fadeInUp",
+                                                "__globals__": {
+                                                    "eihe_background_color": "",
+                                                    "eihe_title_color": "globals\/colors?id=0679442",
+                                                    "eihe_title_typography_typography": "globals\/typography?id=secondary",
+                                                    "eihe_description_color": "globals\/colors?id=primary",
+                                                    "eihe_description_typography_typography": "globals\/typography?id=accent"
+                                                },
+                                                "eihe_background_color": "#141414C7"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "e_image_hover_effects",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": "1",
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": "1",
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": "",
+                    "elType": "column"
+                }
+            ],
+            "isInner": "",
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_canvas"
+    }
+}
